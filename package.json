@@ -1,0 +1,13 @@
+{
+  "name": "klaudev2x-portfolio",
+  "version": "1.0.0",
+  "description": "Claude Atsika Portfolio Website with Vercel Analytics",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build step required'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
